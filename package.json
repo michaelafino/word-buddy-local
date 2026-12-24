@@ -1,0 +1,1 @@
+{"name":"word-buddy-local-prototype","private":true,"type":"module","scripts":{"test":"node --test tests.mjs"}}
