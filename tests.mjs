@@ -38,3 +38,38 @@ test('model cannot rewrite curated definition; hard explanations rejected',()=>{
  assert.equal(parseAnswer('{"sense":1,"definition":"wrong","inThisSentence":"The dog made a sound."}',lookup('bark')).definition,lookup('bark')[1].definition);
 });
 test('context-specific cache',()=>{assert.notEqual(keyFor('bark','dog'),keyFor('bark','tree'));assert.equal(keyFor('Bark!','dog'),keyFor('bark','dog'));});
+import {fixedSense,selectSense,screenSimplification} from './meanings.js';
+import {findIndex,parseGloss,candidates,zipEntries,extract} from './lexicon.js';
+import {readFileSync} from 'node:fs';
+test('radiator is a heater or engine cooling part, not a sound',()=>{
+ assert.equal(fixedSense('radiator','The radiator made a hissing and rumbling noise.'),0);
+ assert.equal(fixedSense('radiator','The car engine needed a new radiator.'),1);
+ assert.match(lookup('radiator')[0].definition,/warms up a room/);
+ assert.equal(fixedSense('radiator','The radiator broke.'),null);
+});
+test('context and ambiguity never create a new definition',()=>{
+ assert.equal(fixedSense('bark','The rough bark scratched his hand.'),0);
+ assert.equal(fixedSense('bark','The dog gave a loud bark.'),1);
+ assert.equal(selectSense('{"sense":1,"definition":"Makes a loud noise"}',lookup('radiator')),1);
+ for(const bad of ['{"sense":-1}','{"sense":2}','{"sense":"0"}','hello'])assert.equal(selectSense(bad,lookup('radiator')),null);
+});
+test('optional simplification rejects unrelated output',()=>{
+ assert.equal(screenSimplification('Makes a loud, noisy sound','a device that gives off heat','radiator'),'');
+ assert.equal(screenSimplification('Something that gives off heat.','a device that gives off heat','radiator'),'Something that gives off heat.');
+});
+test('WordNet index lookup, gloss parsing, and morphology',()=>{
+ const bytes=new TextEncoder().encode('  copyright\napple n 1 0 1 1 00000001\nbark n 2 1 @ 2 2 00000015 00000025\nzebra n 1 0 1 1 00000099\n');
+ assert.deepEqual(findIndex(bytes,'apple'),[1]);assert.deepEqual(findIndex(bytes,'bark'),[15,25]);assert.deepEqual(findIndex(bytes,'zebra'),[99]);assert.deepEqual(findIndex(bytes,'car'),[]);
+ assert.equal(parseGloss('00000015 n | the outside of a tree; "rough bark"','noun').definition,'the outside of a tree');
+ assert.ok(candidates('children','noun','children child\n').includes('child'));assert.ok(candidates('running','verb','running run\n').includes('run'));assert.ok(candidates('stories','noun').includes('story'));
+});
+test('ZIP central directory and raw deflate work on a synthetic fixture',async()=>{
+ // A stored copy of a ZIP fixture made from a synthetic dictionary line, not WordNet data.
+ const bytes=Buffer.from('UEsDBBQAAAAIAAAAIQAAABcAAAAUAAAADAAAAHdvcmRuZXQvdGVzdA==','base64');
+ assert.throws(()=>zipEntries(bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength)));
+ const fixture=readFileSync(new URL('./fixture.zip',import.meta.url));const entries=zipEntries(fixture.buffer.slice(fixture.byteOffset,fixture.byteOffset+fixture.byteLength));
+ assert.equal(await (await extract(entries.get('index.noun'))).text(),'apple n 1 0 1 1 00000000\n');
+});
+test('chapter-book vocabulary sample has curated definitions',()=>{
+ for(const w of ['radiator','swirled','reluctantly','peculiar','abandoned','apprehensive','garment','flora','delicate','vortex','hissing','rumbling','monstrous','trunk','collar','viridian'])assert.ok(lookup(w).length,w);
+});

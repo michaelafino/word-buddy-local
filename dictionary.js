@@ -116,7 +116,11 @@ export const dictionary = {
   "delicate": [
     {
       "definition": "Easy to break or hurt.",
-      "example": "The little glass cup is delicate."
+      "example": "The glass was delicate."
+    },
+    {
+      "definition": "Soft, light, or very pretty.",
+      "example": "The flower had delicate petals."
     }
   ],
   "delighted": [
@@ -372,7 +376,7 @@ export const dictionary = {
   "peculiar": [
     {
       "definition": "Strange or not like most things.",
-      "example": "I heard a peculiar sound."
+      "example": "We heard a peculiar noise."
     }
   ],
   "perplexed": [
@@ -665,8 +669,8 @@ export const dictionary = {
   ],
   "abandoned": [
     {
-      "definition": "Left behind with nobody taking care of it.",
-      "example": "We saw an abandoned house."
+      "definition": "Left behind or no longer used.",
+      "example": "The abandoned house was empty."
     }
   ],
   "peculiarly": [
@@ -981,14 +985,14 @@ export const dictionary = {
   ],
   "vortex": [
     {
-      "definition": "Something moving around and around like a whirlpool.",
-      "example": "Water made a vortex in the sink."
+      "definition": "Water or air that spins around very fast.",
+      "example": "The water spun around in the drain."
     }
   ],
   "monstrous": [
     {
-      "definition": "Very big, or very scary.",
-      "example": "A monstrous wave hit the rocks."
+      "definition": "Very big, ugly, or scary.",
+      "example": "A monstrous creature stood in the woods."
     }
   ],
   "baffled": [
@@ -1799,6 +1803,126 @@ export const dictionary = {
     {
       "definition": "To stay strong when something pushes against you.",
       "example": "The tree can withstand strong winds."
+    }
+  ],
+  "radiator": [
+    {
+      "definition": "Something that warms up a room.",
+      "example": "The radiator kept our room warm."
+    },
+    {
+      "definition": "A part that helps keep a car's engine cool.",
+      "example": "The car's radiator helped keep the engine cool."
+    }
+  ],
+  "rumbling": [
+    {
+      "definition": "Making a deep, low sound.",
+      "example": "We heard thunder rumbling far away."
+    }
+  ],
+  "hissing": [
+    {
+      "definition": "Making a long sound like a snake.",
+      "example": "Air was hissing out of the balloon."
+    }
+  ],
+  "garment": [
+    {
+      "definition": "A piece of clothing.",
+      "example": "A coat is a garment."
+    }
+  ],
+  "draft": [
+    {
+      "definition": "A flow of cold air.",
+      "example": "A draft came under the door."
+    },
+    {
+      "definition": "A first version of something you write.",
+      "example": "I wrote a draft of my story."
+    }
+  ],
+  "trunk": [
+    {
+      "definition": "The thick main part of a tree.",
+      "example": "The tree trunk was wide."
+    },
+    {
+      "definition": "The long nose of an elephant.",
+      "example": "The elephant lifted its trunk."
+    },
+    {
+      "definition": "A place in a car to carry things.",
+      "example": "We put bags in the trunk."
+    }
+  ],
+  "bore": [
+    {
+      "definition": "Made someone feel bored.",
+      "example": "The long talk bored me."
+    },
+    {
+      "definition": "Carried or held something.",
+      "example": "The wall bore the weight of the roof."
+    },
+    {
+      "definition": "Made a hole in something.",
+      "example": "The tool bore a hole in the wood."
+    }
+  ],
+  "bore down": [
+    {
+      "definition": "Moved toward something in a strong or scary way.",
+      "example": "The storm bore down on the town."
+    }
+  ],
+  "sable": [
+    {
+      "definition": "A dark brown or black color.",
+      "example": "The coat was sable."
+    },
+    {
+      "definition": "A small animal with soft brown fur.",
+      "example": "The sable lived in the forest."
+    }
+  ],
+  "viridian": [
+    {
+      "definition": "A deep green color with a little blue in it.",
+      "example": "The artist used viridian paint."
+    }
+  ],
+  "scholar": [
+    {
+      "definition": "A person who studies and learns a lot about something.",
+      "example": "The scholar studied old books."
+    }
+  ],
+  "flora": [
+    {
+      "definition": "The plants that grow in a place.",
+      "example": "The forest has many kinds of flora."
+    }
+  ],
+  "collar": [
+    {
+      "definition": "The part of a shirt or coat around your neck.",
+      "example": "He pulled up his collar."
+    },
+    {
+      "definition": "A band worn around an animal's neck.",
+      "example": "The dog wore a red collar."
+    }
+  ],
+  "radiators": [
+    {
+      "definition": "Things that warm up rooms.",
+      "example": "The radiators kept the rooms warm."
+    },
+    {
+      "definition": "Parts that help keep engines cool.",
+      "example": "Cars have radiators."
     }
   ]
 };
