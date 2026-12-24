@@ -1,5 +1,5 @@
-const CACHE='word-buddy-shell-v5',MODEL='word-buddy-ocr-model-v4';
-const FILES=['./','./index.html','./style.css?v=5','./app.js?v=5','./core.js','./ocr.js','./dictionary.js','./lexicon.js','./meanings.js','./eng.traineddata.gz','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon.png','./icon-maskable-512.png'];
+const CACHE='word-buddy-shell-v6',MODEL='word-buddy-ocr-model-v4';
+const FILES=['./','./index.html','./style.css?v=6','./app.js?v=6','./core.js','./ocr.js','./dictionary.js','./lexicon.js','./meanings.js','./eng.traineddata.gz','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon.png','./icon-maskable-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('word-buddy-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{

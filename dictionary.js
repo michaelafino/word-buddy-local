@@ -1926,3 +1926,44 @@ export const dictionary = {
     }
   ]
 };
+
+Object.assign(dictionary, {
+  "bucket": [
+    {
+      "definition": "A container with a handle for carrying water or other things.",
+      "example": "She filled a bucket with water.",
+      "pos": "thing"
+    },
+    {
+      "definition": "To put things into a container with a handle.",
+      "example": "They put the sand into pails.",
+      "pos": "action"
+    }
+  ],
+  "stare": [
+    {
+      "definition": "To look at something for a long time without looking away.",
+      "example": "He stared at the bright moon.",
+      "pos": "action"
+    }
+  ],
+  "survey": [
+    {
+      "definition": "To look carefully at a whole place or group of things.",
+      "example": "She looked around the room.",
+      "pos": "action"
+    },
+    {
+      "definition": "A set of questions people answer.",
+      "example": "We answered questions about school.",
+      "pos": "thing"
+    }
+  ],
+  "worktable": [
+    {
+      "definition": "A table used for making or fixing things.",
+      "example": "Dad fixed a toy on his worktable.",
+      "pos": "thing"
+    }
+  ]
+});
