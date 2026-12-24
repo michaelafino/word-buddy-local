@@ -26,7 +26,7 @@ export const dictionary = {
   "astonished": [
     {
       "definition": "Very surprised.",
-      "example": "I was astonished by the huge cake."
+      "example": "She was astonished by the trick."
     }
   ],
   "astonishing": [
@@ -56,7 +56,7 @@ export const dictionary = {
   "bewildered": [
     {
       "definition": "Very confused.",
-      "example": "I felt bewildered when the map was upside down."
+      "example": "I was bewildered by the map."
     }
   ],
   "brave": [
@@ -371,8 +371,8 @@ export const dictionary = {
   ],
   "peculiar": [
     {
-      "definition": "Strange or not usual.",
-      "example": "The bird made a peculiar sound."
+      "definition": "Strange or not like most things.",
+      "example": "I heard a peculiar sound."
     }
   ],
   "perplexed": [
@@ -413,8 +413,8 @@ export const dictionary = {
   ],
   "reluctant": [
     {
-      "definition": "Not really wanting to do something.",
-      "example": "I was reluctant to leave the playground."
+      "definition": "Not wanting to do something.",
+      "example": "I was reluctant to leave the park."
     }
   ],
   "remarkable": [
@@ -649,8 +649,8 @@ export const dictionary = {
   ],
   "reluctantly": [
     {
-      "definition": "Doing something even though you do not really want to.",
-      "example": "I reluctantly put away my toys."
+      "definition": "Doing something even when you don't want to.",
+      "example": "I reluctantly put my toys away."
     }
   ],
   "bark": [
@@ -760,7 +760,7 @@ export const dictionary = {
   "hesitant": [
     {
       "definition": "Not sure if you want to do something.",
-      "example": "She was hesitant to try the new game."
+      "example": "I was hesitant to try the slide."
     }
   ],
   "indicate": [
@@ -965,6 +965,840 @@ export const dictionary = {
     {
       "definition": "To move back or take something away.",
       "example": "He began to withdraw his hand."
+    }
+  ],
+  "swirl": [
+    {
+      "definition": "To move around and around.",
+      "example": "The leaves swirled in the wind."
+    }
+  ],
+  "swirled": [
+    {
+      "definition": "Moved around and around.",
+      "example": "Snow swirled in the air."
+    }
+  ],
+  "vortex": [
+    {
+      "definition": "Something moving around and around like a whirlpool.",
+      "example": "Water made a vortex in the sink."
+    }
+  ],
+  "monstrous": [
+    {
+      "definition": "Very big, or very scary.",
+      "example": "A monstrous wave hit the rocks."
+    }
+  ],
+  "baffled": [
+    {
+      "definition": "Very confused.",
+      "example": "I was baffled by the puzzle."
+    }
+  ],
+  "accustomed": [
+    {
+      "definition": "Used to something.",
+      "example": "I am accustomed to walking to school."
+    }
+  ],
+  "adversary": [
+    {
+      "definition": "Someone who is against you.",
+      "example": "The player faced an adversary."
+    }
+  ],
+  "agitate": [
+    {
+      "definition": "To make someone upset or worried.",
+      "example": "The loud sound began to agitate the dog."
+    }
+  ],
+  "anticipate": [
+    {
+      "definition": "To think something will happen soon.",
+      "example": "We anticipate a fun trip."
+    }
+  ],
+  "apparent": [
+    {
+      "definition": "Easy to see or understand.",
+      "example": "The mistake was apparent."
+    }
+  ],
+  "aroma": [
+    {
+      "definition": "A smell, often a nice one.",
+      "example": "The aroma of cookies filled the kitchen."
+    }
+  ],
+  "astound": [
+    {
+      "definition": "To surprise someone very much.",
+      "example": "His trick will astound you."
+    }
+  ],
+  "attentive": [
+    {
+      "definition": "Listening or watching carefully.",
+      "example": "She was attentive during the story."
+    }
+  ],
+  "audible": [
+    {
+      "definition": "Loud enough to hear.",
+      "example": "The whisper was barely audible."
+    }
+  ],
+  "awe": [
+    {
+      "definition": "A feeling of wonder or surprise.",
+      "example": "We looked at the waterfall in awe."
+    }
+  ],
+  "barrage": [
+    {
+      "definition": "Many things coming very quickly.",
+      "example": "We heard a barrage of questions."
+    }
+  ],
+  "beckon": [
+    {
+      "definition": "To wave or signal someone to come.",
+      "example": "Dad began to beckon me over."
+    }
+  ],
+  "blurt": [
+    {
+      "definition": "To say something suddenly without thinking.",
+      "example": "Do not blurt out the answer."
+    }
+  ],
+  "bolted": [
+    {
+      "definition": "Ran away very quickly.",
+      "example": "The rabbit bolted into the bushes."
+    }
+  ],
+  "brisk": [
+    {
+      "definition": "Quick and full of energy.",
+      "example": "We took a brisk walk."
+    }
+  ],
+  "brittle": [
+    {
+      "definition": "Easy to break.",
+      "example": "The dry stick was brittle."
+    }
+  ],
+  "bustle": [
+    {
+      "definition": "To move around in a busy way.",
+      "example": "People bustle around the market."
+    }
+  ],
+  "cascade": [
+    {
+      "definition": "To fall down like water.",
+      "example": "The leaves cascade down the hill."
+    }
+  ],
+  "cavern": [
+    {
+      "definition": "A large cave.",
+      "example": "We saw a cavern in the mountain."
+    }
+  ],
+  "clammy": [
+    {
+      "definition": "A little wet and cold.",
+      "example": "His hands felt clammy."
+    }
+  ],
+  "clatter": [
+    {
+      "definition": "To make a loud sound by hitting things together.",
+      "example": "The dishes began to clatter."
+    }
+  ],
+  "clench": [
+    {
+      "definition": "To hold something very tightly.",
+      "example": "He began to clench his fists."
+    }
+  ],
+  "commotion": [
+    {
+      "definition": "A lot of noisy activity.",
+      "example": "We heard a commotion outside."
+    }
+  ],
+  "companion": [
+    {
+      "definition": "Someone who spends time with you.",
+      "example": "My dog is my companion."
+    }
+  ],
+  "compel": [
+    {
+      "definition": "To make someone do something.",
+      "example": "The rules compel us to wait."
+    }
+  ],
+  "conclude": [
+    {
+      "definition": "To finish or decide something.",
+      "example": "We conclude that the door is locked."
+    }
+  ],
+  "confide": [
+    {
+      "definition": "To tell someone a secret you trust them with.",
+      "example": "I confide in my friend."
+    }
+  ],
+  "confront": [
+    {
+      "definition": "To face something or someone difficult.",
+      "example": "She had to confront her fear."
+    }
+  ],
+  "conspicuous": [
+    {
+      "definition": "Very easy to notice.",
+      "example": "His bright hat was conspicuous."
+    }
+  ],
+  "contort": [
+    {
+      "definition": "To twist into an unusual shape.",
+      "example": "He tried to contort his face."
+    }
+  ],
+  "cramped": [
+    {
+      "definition": "Too small to move around easily.",
+      "example": "The car felt cramped."
+    }
+  ],
+  "crouch": [
+    {
+      "definition": "To bend down low.",
+      "example": "We crouch behind the wall."
+    }
+  ],
+  "debris": [
+    {
+      "definition": "Broken bits left after something is damaged.",
+      "example": "Debris covered the road."
+    }
+  ],
+  "deceive": [
+    {
+      "definition": "To trick someone into believing something false.",
+      "example": "The trickster tried to deceive us."
+    }
+  ],
+  "dejected": [
+    {
+      "definition": "Feeling very sad or let down.",
+      "example": "He looked dejected after losing."
+    }
+  ],
+  "deserted": [
+    {
+      "definition": "Empty because everyone has left.",
+      "example": "The playground was deserted."
+    }
+  ],
+  "dismay": [
+    {
+      "definition": "A feeling of worry or sadness.",
+      "example": "She saw the broken toy with dismay."
+    }
+  ],
+  "disperse": [
+    {
+      "definition": "To spread out or move apart.",
+      "example": "The crowd began to disperse."
+    }
+  ],
+  "distorted": [
+    {
+      "definition": "Changed so it looks or sounds wrong.",
+      "example": "The mirror made my face look distorted."
+    }
+  ],
+  "distraught": [
+    {
+      "definition": "Very upset or worried.",
+      "example": "He was distraught when his pet went missing."
+    }
+  ],
+  "douse": [
+    {
+      "definition": "To pour water over something.",
+      "example": "We douse the fire with water."
+    }
+  ],
+  "dwindle": [
+    {
+      "definition": "To become smaller or fewer.",
+      "example": "Our snacks began to dwindle."
+    }
+  ],
+  "elaborate": [
+    {
+      "definition": "Made with lots of detail.",
+      "example": "She wore an elaborate costume."
+    }
+  ],
+  "elusive": [
+    {
+      "definition": "Hard to find or catch.",
+      "example": "The elusive rabbit hid again."
+    }
+  ],
+  "emerge": [
+    {
+      "definition": "To come out from somewhere.",
+      "example": "The mouse will emerge from its hole."
+    }
+  ],
+  "encounter": [
+    {
+      "definition": "To meet or find something.",
+      "example": "We encounter a deer on our walk."
+    }
+  ],
+  "engulf": [
+    {
+      "definition": "To cover or surround all of something.",
+      "example": "Fog began to engulf the town."
+    }
+  ],
+  "enrage": [
+    {
+      "definition": "To make someone very angry.",
+      "example": "The unfair rule began to enrage him."
+    }
+  ],
+  "enthralled": [
+    {
+      "definition": "Very interested in something.",
+      "example": "The children were enthralled by the show."
+    }
+  ],
+  "erupt": [
+    {
+      "definition": "To burst out suddenly.",
+      "example": "The crowd began to erupt in cheers."
+    }
+  ],
+  "exasperated": [
+    {
+      "definition": "Very annoyed.",
+      "example": "She was exasperated by the noise."
+    }
+  ],
+  "exclaim": [
+    {
+      "definition": "To say something loudly because of a strong feeling.",
+      "example": "He began to exclaim in joy."
+    }
+  ],
+  "falter": [
+    {
+      "definition": "To slow down or stop because you are unsure.",
+      "example": "Her voice began to falter."
+    }
+  ],
+  "fathom": [
+    {
+      "definition": "To understand something hard to figure out.",
+      "example": "I could not fathom the riddle."
+    }
+  ],
+  "feeble": [
+    {
+      "definition": "Very weak.",
+      "example": "The kitten made a feeble sound."
+    }
+  ],
+  "ferocious": [
+    {
+      "definition": "Very fierce or wild.",
+      "example": "The lion gave a ferocious roar."
+    }
+  ],
+  "flicker": [
+    {
+      "definition": "To shine and then grow dim again and again.",
+      "example": "The candle began to flicker."
+    }
+  ],
+  "flinch": [
+    {
+      "definition": "To pull back quickly because you are scared or hurt.",
+      "example": "I flinch at a loud bang."
+    }
+  ],
+  "frenzy": [
+    {
+      "definition": "A time of wild, excited activity.",
+      "example": "The puppies ran in a frenzy."
+    }
+  ],
+  "gasp": [
+    {
+      "definition": "To take a quick breath because you are surprised.",
+      "example": "I gasped at the magic trick."
+    }
+  ],
+  "gaunt": [
+    {
+      "definition": "Very thin and tired-looking.",
+      "example": "The long walk left him looking gaunt."
+    }
+  ],
+  "gaze": [
+    {
+      "definition": "To look at something for a long time.",
+      "example": "We gaze at the stars."
+    }
+  ],
+  "gesture": [
+    {
+      "definition": "A movement that shows what you mean.",
+      "example": "She made a gesture to come closer."
+    }
+  ],
+  "glisten": [
+    {
+      "definition": "To shine a little, often because something is wet.",
+      "example": "The drops glisten in the sun."
+    }
+  ],
+  "grim": [
+    {
+      "definition": "Very serious, sad, or worrying.",
+      "example": "He gave a grim look."
+    }
+  ],
+  "grip": [
+    {
+      "definition": "To hold something tightly.",
+      "example": "Grip the handle."
+    }
+  ],
+  "gurgle": [
+    {
+      "definition": "To make the sound of water bubbling.",
+      "example": "The drain began to gurgle."
+    }
+  ],
+  "haggard": [
+    {
+      "definition": "Looking very tired.",
+      "example": "After the long trip he looked haggard."
+    }
+  ],
+  "hastily": [
+    {
+      "definition": "Very quickly, without much care.",
+      "example": "I hastily packed my bag."
+    }
+  ],
+  "heed": [
+    {
+      "definition": "To listen to and follow advice.",
+      "example": "Heed the warning sign."
+    }
+  ],
+  "hinder": [
+    {
+      "definition": "To make something harder to do.",
+      "example": "The muddy shoes hinder our walk."
+    }
+  ],
+  "huddled": [
+    {
+      "definition": "Crowded close together.",
+      "example": "The chicks huddled together."
+    }
+  ],
+  "hurl": [
+    {
+      "definition": "To throw something with great force.",
+      "example": "He tried to hurl the ball."
+    }
+  ],
+  "imminent": [
+    {
+      "definition": "About to happen very soon.",
+      "example": "The storm was imminent."
+    }
+  ],
+  "implore": [
+    {
+      "definition": "To ask someone very strongly for something.",
+      "example": "I implore you to help me."
+    }
+  ],
+  "incessant": [
+    {
+      "definition": "Going on without stopping.",
+      "example": "The incessant ringing was annoying."
+    }
+  ],
+  "inquire": [
+    {
+      "definition": "To ask a question.",
+      "example": "We inquire about the lost bag."
+    }
+  ],
+  "intently": [
+    {
+      "definition": "With all your attention on something.",
+      "example": "He listened intently."
+    }
+  ],
+  "intricate": [
+    {
+      "definition": "Made of many small parts.",
+      "example": "The puzzle had an intricate design."
+    }
+  ],
+  "jolt": [
+    {
+      "definition": "To move suddenly with a shake.",
+      "example": "The bus gave a jolt."
+    }
+  ],
+  "jostle": [
+    {
+      "definition": "To bump or push against someone.",
+      "example": "People jostle in the crowd."
+    }
+  ],
+  "lapse": [
+    {
+      "definition": "A short time when something stops or fails.",
+      "example": "There was a lapse in the sound."
+    }
+  ],
+  "linger": [
+    {
+      "definition": "To stay a little longer.",
+      "example": "We linger at the park."
+    }
+  ],
+  "luminous": [
+    {
+      "definition": "Giving off light or shining.",
+      "example": "The luminous moon lit the sky."
+    }
+  ],
+  "lunge": [
+    {
+      "definition": "To move forward quickly and suddenly.",
+      "example": "The cat began to lunge at the toy."
+    }
+  ],
+  "majestic": [
+    {
+      "definition": "Very grand and beautiful.",
+      "example": "We saw a majestic mountain."
+    }
+  ],
+  "meek": [
+    {
+      "definition": "Quiet and not likely to fight back.",
+      "example": "The meek kitten hid behind its mother."
+    }
+  ],
+  "meticulous": [
+    {
+      "definition": "Very careful about small details.",
+      "example": "She was meticulous with her drawing."
+    }
+  ],
+  "nudge": [
+    {
+      "definition": "To push gently.",
+      "example": "I nudge the door open."
+    }
+  ],
+  "overtake": [
+    {
+      "definition": "To catch up and go past someone.",
+      "example": "The bike began to overtake the walker."
+    }
+  ],
+  "peril": [
+    {
+      "definition": "Serious danger.",
+      "example": "The lost hikers were in peril."
+    }
+  ],
+  "persistent": [
+    {
+      "definition": "Keeping on trying without giving up.",
+      "example": "He was persistent with the puzzle."
+    }
+  ],
+  "petrified": [
+    {
+      "definition": "Very scared.",
+      "example": "She was petrified of the loud sound."
+    }
+  ],
+  "plausible": [
+    {
+      "definition": "Something that could be true.",
+      "example": "His answer sounded plausible."
+    }
+  ],
+  "plodded": [
+    {
+      "definition": "Walked slowly with heavy steps.",
+      "example": "We plodded through the mud."
+    }
+  ],
+  "precaution": [
+    {
+      "definition": "Something you do to stay safe.",
+      "example": "Wearing a helmet is a precaution."
+    }
+  ],
+  "proclaim": [
+    {
+      "definition": "To say something loudly or officially.",
+      "example": "They proclaim the winner."
+    }
+  ],
+  "protrude": [
+    {
+      "definition": "To stick out from something.",
+      "example": "The nail began to protrude from the wood."
+    }
+  ],
+  "ravine": [
+    {
+      "definition": "A deep, narrow valley.",
+      "example": "We looked down into the ravine."
+    }
+  ],
+  "recede": [
+    {
+      "definition": "To move farther away.",
+      "example": "The flood waters began to recede."
+    }
+  ],
+  "recoil": [
+    {
+      "definition": "To pull back suddenly.",
+      "example": "The cat recoiled at the spray of water."
+    }
+  ],
+  "relentless": [
+    {
+      "definition": "Not stopping or giving up.",
+      "example": "The relentless rain kept falling."
+    }
+  ],
+  "retrieve": [
+    {
+      "definition": "To get something and bring it back.",
+      "example": "The dog will retrieve the ball."
+    }
+  ],
+  "rigid": [
+    {
+      "definition": "Stiff and hard to bend.",
+      "example": "The rigid board held its shape."
+    }
+  ],
+  "rummage": [
+    {
+      "definition": "To search by moving things around.",
+      "example": "I rummage through my bag."
+    }
+  ],
+  "savor": [
+    {
+      "definition": "To enjoy something slowly and fully.",
+      "example": "I savor the last bite of cake."
+    }
+  ],
+  "scowl": [
+    {
+      "definition": "To make an angry face.",
+      "example": "He began to scowl."
+    }
+  ],
+  "secluded": [
+    {
+      "definition": "Away from other people and places.",
+      "example": "The cabin was secluded."
+    }
+  ],
+  "sheer": [
+    {
+      "definition": "Very steep or straight up and down.",
+      "example": "The cliff had a sheer drop."
+    }
+  ],
+  "shudder": [
+    {
+      "definition": "To shake for a short time, often from fear or cold.",
+      "example": "I shudder in the wind."
+    }
+  ],
+  "sluggish": [
+    {
+      "definition": "Slow and tired.",
+      "example": "I felt sluggish in the morning."
+    }
+  ],
+  "soothe": [
+    {
+      "definition": "To help someone feel calm or less hurt.",
+      "example": "Mom tried to soothe the baby."
+    }
+  ],
+  "splinter": [
+    {
+      "definition": "A tiny sharp piece of wood or other material.",
+      "example": "I got a splinter in my finger."
+    }
+  ],
+  "squint": [
+    {
+      "definition": "To partly close your eyes to see better.",
+      "example": "I squint in the bright sun."
+    }
+  ],
+  "stark": [
+    {
+      "definition": "Very plain, clear, or bare.",
+      "example": "The room looked stark."
+    }
+  ],
+  "strenuous": [
+    {
+      "definition": "Taking a lot of hard work.",
+      "example": "The hike was strenuous."
+    }
+  ],
+  "subside": [
+    {
+      "definition": "To become less strong or stop.",
+      "example": "The wind began to subside."
+    }
+  ],
+  "surge": [
+    {
+      "definition": "To move or rise suddenly and strongly.",
+      "example": "Water began to surge over the rocks."
+    }
+  ],
+  "thrive": [
+    {
+      "definition": "To grow well or do very well.",
+      "example": "Plants thrive in sunlight."
+    }
+  ],
+  "thwart": [
+    {
+      "definition": "To stop someone from doing what they planned.",
+      "example": "We thwarted the sneaky plan."
+    }
+  ],
+  "torrential": [
+    {
+      "definition": "Falling very hard, like a lot of rain.",
+      "example": "Torrential rain soaked the yard."
+    }
+  ],
+  "trudge": [
+    {
+      "definition": "To walk slowly with heavy steps.",
+      "example": "We trudge through thick snow."
+    }
+  ],
+  "tumble": [
+    {
+      "definition": "To fall or roll over and over.",
+      "example": "The ball began to tumble downhill."
+    }
+  ],
+  "uncanny": [
+    {
+      "definition": "Strange in a surprising way.",
+      "example": "He had an uncanny guess."
+    }
+  ],
+  "unison": [
+    {
+      "definition": "All together at the same time.",
+      "example": "We sang in unison."
+    }
+  ],
+  "vast": [
+    {
+      "definition": "Very large.",
+      "example": "The ocean is vast."
+    }
+  ],
+  "veer": [
+    {
+      "definition": "To suddenly change direction.",
+      "example": "The car began to veer left."
+    }
+  ],
+  "vivid": [
+    {
+      "definition": "Very bright or clear.",
+      "example": "She drew a vivid picture."
+    }
+  ],
+  "wail": [
+    {
+      "definition": "To cry out loudly.",
+      "example": "The baby began to wail."
+    }
+  ],
+  "waver": [
+    {
+      "definition": "To shake or be unsure what to do.",
+      "example": "His voice began to waver."
+    }
+  ],
+  "whirl": [
+    {
+      "definition": "To turn around very quickly.",
+      "example": "The wind made the leaves whirl."
+    }
+  ],
+  "wilt": [
+    {
+      "definition": "To droop because of being dry or weak.",
+      "example": "The flower began to wilt."
+    }
+  ],
+  "wistful": [
+    {
+      "definition": "A little sad because you wish for something.",
+      "example": "She gave a wistful look at the old photo."
+    }
+  ],
+  "withstand": [
+    {
+      "definition": "To stay strong when something pushes against you.",
+      "example": "The tree can withstand strong winds."
     }
   ]
 };
